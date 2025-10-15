@@ -1,0 +1,8 @@
+{
+  "name": "iOS Emojis",
+  "description": "Replaces default Discord emojis with iOS style.",
+  "emoji": {
+    "enabled": true,
+    "font": "Apple Color Emoji"
+  }
+}
